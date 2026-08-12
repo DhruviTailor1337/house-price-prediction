@@ -183,7 +183,7 @@ min_samples_leaf = 1
 max_depth = 5
 learning_rate = 0.1
 ```
-## 📌 Conclusion
+## Conclusion
 
 This project demonstrates a complete machine learning workflow for house price prediction.
 
@@ -193,7 +193,7 @@ The project also demonstrates how exploratory data analysis, feature engineering
 
 ---
 
-## 👩‍💻 Author
+## Author
 
 **Dhruvi**
 
