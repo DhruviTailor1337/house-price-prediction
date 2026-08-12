@@ -182,3 +182,19 @@ min_samples_split = 5
 min_samples_leaf = 1
 max_depth = 5
 learning_rate = 0.1
+
+## 📌 Conclusion
+
+This project demonstrates a complete machine learning workflow for house price prediction.
+
+After comparing multiple regression algorithms and applying hyperparameter tuning and logarithmic target transformation, the Gradient Boosting Regressor achieved the best overall performance with an R² score of **0.7181** and an MAE of approximately **$101,027**.
+
+The project also demonstrates how exploratory data analysis, feature engineering, outlier investigation, and appropriate target transformation can improve the performance of a machine learning regression model.
+
+---
+
+## 👩‍💻 Author
+
+**Dhruvi**
+
+This project was developed as a machine learning project for house price prediction.
