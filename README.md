@@ -182,7 +182,7 @@ min_samples_split = 5
 min_samples_leaf = 1
 max_depth = 5
 learning_rate = 0.1
-
+```
 ## 📌 Conclusion
 
 This project demonstrates a complete machine learning workflow for house price prediction.
